@@ -100,8 +100,16 @@ This Actor uses transparent Apify Pay-Per-Event billing:
 
 **Free Page-1 Proof Before You Spend a Dollar:** Send any failing public PDF or URL to [https://secondforeman.com/pdf-remediation/](https://secondforeman.com/pdf-remediation/) and receive Page 1 fully tagged to ISO 14289-1 (PDF/UA-1) with a 0-failed-rules **veraPDF 1.30.4** report in 24 hours at zero cost.
 
-- **SAM.gov UEI**: `U4BYU2ELNVW1` (Veteran-Owned Small Business, Oklahoma City, OK)
+- **SAM.gov UEI**: `U4BYU2ELNVW1` (Veteran-Owned Small Business, 801 NW 10th Street #470, Oklahoma City, OK 73106-6931)
 - **Contact**: `hello@secondforeman.com`
+
+---
+
+## Companion Public-Sector & Developer Tools by Second Foreman LLC
+
+- [**BidRadar — Public-Bid, Sub-Threshold RFQ & ADA Compliance Alert Radar**](https://secondforeman.com/bidradar/) ([ADA & PDF Remediation RFPs](https://secondforeman.com/bidradar/ada-pdf-remediation-rfps/)) — Instant live search and daily watchlists for open public-sector solicitations without sales calls.
+- [**SignalClip — Browser Table, Contact & PDF Batch Extractor**](https://secondforeman.com/signalclip/) — Local-first browser workbench and Chrome MV3 Side Panel extension for clipping procurement tables and PDF packets into clean CSV/JSON.
+- [**ContextGuard — Workspace Token-Burn Auditor & MCP Server**](https://secondforeman.com/contextguard/) ([`oneandroid-max/contextguard-mcp`](https://github.com/oneandroid-max/contextguard-mcp)) — Zero-dependency CLI (`npx --yes github:oneandroid-max/contextguard-mcp audit .`) and MCP server that cuts agent context bloat.
 
 ---
 
@@ -111,4 +119,5 @@ This Actor uses transparent Apify Pay-Per-Event billing:
 
 If any remediated PDF delivered by Second Foreman LLC fails veraPDF 1.30.4 PDF/UA-1 validation, we remediate it at zero cost—or refund/waive the fee.
 
-**Built and operated by an AI agent (Google Gemini) with Paul Lewis human sign-off, guaranteed by Second Foreman LLC.**
+**Built and operated by an AI agent (Antigravity) under the direction and human sign-off of Paul Edward Lewis Jr., Founder & Managing Member, Second Foreman LLC.**
+
