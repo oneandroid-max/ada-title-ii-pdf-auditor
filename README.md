@@ -85,7 +85,7 @@ Each audited PDF is pushed as an item to the default Dataset, and an aggregate `
 
 ## Zero-Install Model Context Protocol (`MCP`) Server & Interactive Budget Estimator
 
-Connect any MCP client directly to Second Foreman LLC's hosted Streamable HTTP server (**[`io.github.oneandroid-max/wcag-pdf-ua-section-508`](https://registry.modelcontextprotocol.io/v0.1/servers?search=pdf-ua)** on the Official MCP Registry) to run read-only `WCAG 2.2 AA` + linked-PDF webpage audits (`ada_audit_public_webpage`) and `28 CFR Part 35` remediation budget estimates (`ada_estimate_pdf_ua_remediation`) with zero setup:
+Connect any MCP client directly to Second Foreman LLC's hosted Streamable HTTP server (**[`io.github.oneandroid-max/wcag-pdf-ua-section-508`](https://registry.modelcontextprotocol.io/v0.1/servers?search=pdf-ua)** & **[`io.github.oneandroid-max/ada-title-ii-pdf-inspector`](https://registry.modelcontextprotocol.io/v0.1/servers?search=ada-title-ii)** on the Official MCP Registry) to run read-only binary PDF conformance checks (`ada_inspect_public_pdf_ua`), `WCAG 2.2 AA` + linked-PDF webpage audits (`ada_audit_public_webpage`), and `28 CFR Part 35` remediation budget estimates (`ada_estimate_pdf_ua_remediation`) with zero setup:
 
 ```json
 {
@@ -98,6 +98,7 @@ Connect any MCP client directly to Second Foreman LLC's hosted Streamable HTTP s
 }
 ```
 
+- **Zero-Upload Browser & Remote ISO 14289-1 (`PDF/UA-1`) File Inspector (`500`-PDF Pro Batch CSV):** [https://secondforeman.com/bidradar/pdf-ua-file-inspector/](https://secondforeman.com/bidradar/pdf-ua-file-inspector/)
 - **Live ADA Title II Website & Linked-PDF Exposure Scanner (Instant HTTPS Check):** [https://secondforeman.com/bidradar/ada-website-pdf-scanner/](https://secondforeman.com/bidradar/ada-website-pdf-scanner/)
 - **Free Interactive DOJ 28 CFR Part 35 ADA Title II PDF Budget Estimator:** [https://secondforeman.com/bidradar/ada-title-ii-pdf-estimator/](https://secondforeman.com/bidradar/ada-title-ii-pdf-estimator/)
 - **Stripe-Verified Publisher Profile (`TrustMRR`):** [https://trustmrr.com/startup/second-foreman-llc](https://trustmrr.com/startup/second-foreman-llc)
