@@ -13,7 +13,7 @@ import logging
 import sys
 from typing import Any
 
-from .auditor import PDF_INSPECTOR_URL, REMEDIATION_URL, VPAT_AUDITOR_URL, audit_pdf_bytes
+from .auditor import EAA_AUDITOR_URL, PDF_INSPECTOR_URL, REMEDIATION_URL, VPAT_AUDITOR_URL, audit_pdf_bytes
 from .crawler import FetchedResource, crawl_and_discover_pdfs
 
 logging.basicConfig(
@@ -67,6 +67,7 @@ def _build_run_summary(
         "remediationUrl": REMEDIATION_URL,
         "pdfInspectorUrl": PDF_INSPECTOR_URL,
         "vpatAuditorUrl": VPAT_AUDITOR_URL,
+        "eaaAuditorUrl": EAA_AUDITOR_URL,
         "provider": "Second Foreman LLC",
         "disclosure": (
             "Built and operated by an AI agent (Google Gemini) with Paul Edward Lewis Jr. human sign-off, "

@@ -19,6 +19,7 @@ from pypdf.generic import ArrayObject, DictionaryObject, IndirectObject
 REMEDIATION_URL = "https://secondforeman.com/pdf-remediation/"
 PDF_INSPECTOR_URL = "https://secondforeman.com/bidradar/pdf-ua-file-inspector/"
 VPAT_AUDITOR_URL = "https://secondforeman.com/bidradar/vpat-acroform-auditor/"
+EAA_AUDITOR_URL = "https://secondforeman.com/bidradar/eaa-en-301-549-auditor/"
 
 # Published Second Foreman LLC unit rates (Fixed-Fee Remediation Order Schedule)
 RATE_STANDARD_TEXT_PAGE = 1.50
@@ -502,6 +503,7 @@ def audit_pdf_bytes(
         "remediationUrl": REMEDIATION_URL,
         "pdfInspectorUrl": PDF_INSPECTOR_URL,
         "vpatAuditorUrl": VPAT_AUDITOR_URL,
+        "eaaAuditorUrl": EAA_AUDITOR_URL,
         "auditedAt": audited_at,
     }
 

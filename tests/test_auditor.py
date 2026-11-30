@@ -51,6 +51,7 @@ class AuditorTests(unittest.TestCase):
         self.assertEqual(res["remediationUrl"], REMEDIATION_URL)
         self.assertEqual(res["pdfInspectorUrl"], PDF_INSPECTOR_URL)
         self.assertEqual(res["vpatAuditorUrl"], VPAT_AUDITOR_URL)
+        self.assertEqual(res["eaaAuditorUrl"], "https://secondforeman.com/bidradar/eaa-en-301-549-auditor/")
         self.assertEqual(res["formFieldCount"], 1)
         self.assertEqual(res["missingTooltips"], 1)
         self.assertEqual(res["status"], "FAIL")
@@ -65,6 +66,7 @@ class AuditorTests(unittest.TestCase):
         self.assertEqual(summary["remediationUrl"], REMEDIATION_URL)
         self.assertEqual(summary["pdfInspectorUrl"], PDF_INSPECTOR_URL)
         self.assertEqual(summary["vpatAuditorUrl"], VPAT_AUDITOR_URL)
+        self.assertEqual(summary["eaaAuditorUrl"], "https://secondforeman.com/bidradar/eaa-en-301-549-auditor/")
         self.assertIn("Paul Edward Lewis Jr.", summary["disclosure"])
 
     def test_normalize_start_urls_handles_strings_and_dicts(self) -> None:
@@ -77,6 +79,9 @@ class AuditorTests(unittest.TestCase):
         parts = actor_cfg["version"].split(".")
         self.assertEqual(len(parts), 2)
         self.assertTrue(all(p.isdigit() for p in parts))
+        ds_cfg = json.loads((repo_root / ".actor" / "dataset_schema.json").read_text(encoding="utf-8"))
+        self.assertIn("eaaAuditorUrl", ds_cfg["views"]["overview"]["transformation"]["fields"])
+        self.assertIn("eaaAuditorUrl", ds_cfg["views"]["overview"]["display"]["properties"])
 
 
 if __name__ == "__main__":
