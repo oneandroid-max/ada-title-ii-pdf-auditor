@@ -12,6 +12,10 @@ Audit public websites, municipal `/DocumentCenter` repositories, board packet ar
 
 Designed for state and local governments, transit authorities, housing authorities, school districts, universities, EU/UK digital services, legal compliance teams, and accessibility consultants preparing for the **DOJ ADA Title II Web & Mobile Rule** and the **European Accessibility Act (`Directive (EU) 2019/882`)**.
 
+> **Run Instantly in Your Browser (Zero File Upload) or Unlock Pro Exports:**
+> - **[Zero-Upload PDF/UA-1 File Inspector](https://secondforeman.com/bidradar/pdf-ua-file-inspector/)** · **[Fillable AcroForm & VPAT 2.5 Auditor](https://secondforeman.com/bidradar/vpat-acroform-auditor/)** · **[Texas DIR PDAA, VADSIR & State Scorer](https://secondforeman.com/bidradar/state-procurement-pdaa-vadsir-scorer/)** · **[DOJ 28 CFR § 35.201 & § 35.204 Worksheet](https://secondforeman.com/bidradar/ada-title-ii-exceptions-undue-burden-worksheet/)**
+> - **Instant Self-Serve Pro Pass (Stripe):** [**Unlock Monthly Pro ($29/mo, cancel anytime)**](https://buy.stripe.com/bJeaEWbzU1Cd3Lt3wsfUQ05) · [**Founding Annual Suite ($149/yr)**](https://buy.stripe.com/8x214meM6cgRchZ1okfUQ06) — *billed via Second Foreman's unified **SignalClip Pro** pass; one instant `SC1.` key unlocks 500-PDF batch CSVs, automated VPAT 2.5 / PDAA / Annex V `.md`+`.csv` exports, BidRadar, ContextGuard & SignalClip.*
+
 ---
 
 ## What It Checks on Every Discovered PDF
