@@ -24,6 +24,7 @@
           "remediationEstimateUsd",
           "pdfInspectorUrl",
           "vpatAuditorUrl",
+          "eaaAuditorUrl",
           "url"
         ]
       },
@@ -48,6 +49,7 @@
           "remediationEstimateUsd": { "label": "Est. Fix ($)", "format": "number" },
           "pdfInspectorUrl": { "label": "PDF/UA Inspector", "format": "link" },
           "vpatAuditorUrl": { "label": "VPAT 2.5 Auditor", "format": "link" },
+          "eaaAuditorUrl": { "label": "EU EAA Auditor", "format": "link" },
           "url": { "label": "PDF URL", "format": "link" }
         }
       }
