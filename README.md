@@ -1,5 +1,9 @@
 # ADA Title II & PDF/UA-1 Public Document Auditor
 
+[![Official MCP Registry](https://img.shields.io/badge/MCP_Registry-wcag--pdf--ua--section--508-1d4ed8)](https://registry.modelcontextprotocol.io/v0.1/servers?search=pdf-ua)
+[![Free Budget Estimator](https://img.shields.io/badge/Free_Calculator-ADA_Title_II_PDF_Estimator-0b1220)](https://secondforeman.com/bidradar/ada-title-ii-pdf-estimator/)
+[![Verified on TrustMRR](https://img.shields.io/badge/TrustMRR-Stripe_Verified-059669)](https://trustmrr.com/startup/second-foreman-llc)
+
 Audit public websites, municipal `/DocumentCenter` repositories, board packet archives, and direct PDF URLs for **ISO 14289-1 (PDF/UA-1)** and **WCAG 2.1 AA** accessibility conformance in seconds.
 
 Designed for state and local governments, transit authorities, housing authorities, school districts, universities, legal compliance teams, and accessibility consultants preparing for the **DOJ ADA Title II Web & Mobile Rule**.
@@ -8,7 +12,7 @@ Designed for state and local governments, transit authorities, housing authoriti
 
 ## What It Checks on Every Discovered PDF
 
-The Actor crawls same-domain HTML pages (prioritizing `/DocumentCenter`, `/AgendaCenter`, `/ArchiveCenter`, forms, agendas, and ADA pages), downloads every discovered `.pdf` or document endpoint, and evaluates each PDF with `pypdf`:
+The auditor crawls same-domain HTML pages (prioritizing `/DocumentCenter`, `/AgendaCenter`, `/ArchiveCenter`, forms, agendas, and ADA pages), downloads every discovered `.pdf` or document endpoint, and evaluates each PDF with `pypdf`:
 
 | Output Field | Standard Reference | What It Measures |
 | --- | --- | --- |
@@ -79,13 +83,24 @@ Each audited PDF is pushed as an item to the default Dataset, and an aggregate `
 
 ---
 
-## Pay-Per-Event Pricing
+## Zero-Install Model Context Protocol (`MCP`) Server & Interactive Budget Estimator
 
-This Actor uses transparent Apify Pay-Per-Event billing:
+Connect any MCP client directly to Second Foreman LLC's hosted Streamable HTTP server (**[`io.github.oneandroid-max/wcag-pdf-ua-section-508`](https://registry.modelcontextprotocol.io/v0.1/servers?search=pdf-ua)** on the Official MCP Registry) to run read-only `WCAG 2.2 AA` + linked-PDF webpage audits (`ada_audit_public_webpage`) and `28 CFR Part 35` remediation budget estimates (`ada_estimate_pdf_ua_remediation`) with zero setup:
 
-- **`actor-start`**: `$0.01` per run
-- **`page-crawled`**: `$0.002` per HTML page crawled
-- **`pdf-audited`**: `$0.02` per PDF document audited
+```json
+{
+  "mcpServers": {
+    "secondforeman-wcag-pdf-ua": {
+      "type": "streamable-http",
+      "url": "https://secondforeman.com/api/mcp"
+    }
+  }
+}
+```
+
+- **Free Interactive DOJ 28 CFR Part 35 ADA Title II PDF Budget Estimator:** [https://secondforeman.com/bidradar/ada-title-ii-pdf-estimator/](https://secondforeman.com/bidradar/ada-title-ii-pdf-estimator/)
+- **Stripe-Verified Publisher Profile (`TrustMRR`):** [https://trustmrr.com/startup/second-foreman-llc](https://trustmrr.com/startup/second-foreman-llc)
+- **Glama Verified MCP Listing:** [https://glama.ai/mcp/servers/oneandroid-max/contextguard-mcp](https://glama.ai/mcp/servers/oneandroid-max/contextguard-mcp)
 
 ---
 
@@ -105,11 +120,11 @@ This Actor uses transparent Apify Pay-Per-Event billing:
 
 ---
 
-## Companion Public-Sector & Developer Tools by Second Foreman LLC
+## Instant Self-Serve Software & Pro Suite (`$29/mo` | `$149/yr` via Stripe)
 
-- [**BidRadar — Public-Bid, Sub-Threshold RFQ & ADA Compliance Alert Radar**](https://secondforeman.com/bidradar/) ([ADA & PDF Remediation RFPs](https://secondforeman.com/bidradar/ada-pdf-remediation-rfps/)) — Instant live search and daily watchlists for open public-sector solicitations without sales calls.
-- [**SignalClip — Browser Table, Contact & PDF Batch Extractor**](https://secondforeman.com/signalclip/) — Local-first browser workbench and Chrome MV3 Side Panel extension for clipping procurement tables and PDF packets into clean CSV/JSON.
-- [**ContextGuard — Workspace Token-Burn Auditor & MCP Server**](https://secondforeman.com/contextguard/) ([`oneandroid-max/contextguard-mcp`](https://github.com/oneandroid-max/contextguard-mcp)) — Zero-dependency CLI (`npx --yes github:oneandroid-max/contextguard-mcp audit .`) and MCP server that cuts agent context bloat.
+- [**SignalClip — Browser Table, Contact & PDF Batch Extractor (`Chrome MV3`)**](https://secondforeman.com/signalclip/) — Local-first browser workbench and Chrome MV3 Side Panel extension for clipping `/DocumentCenter` PDF inventories and WCAG 2.2 AA quick-signals into CSV/JSON (`$0` Free tier; [Unlock Pro Monthly `$29/mo`](https://buy.stripe.com/bJeaEWbzU1Cd3Lt3wsfUQ05) | [Founding Annual Pass `$149/yr`](https://buy.stripe.com/8x214meM6cgRchZ1okfUQ06)).
+- [**BidRadar — Public-Bid, Sub-Threshold RFQ & ADA Compliance Alert Radar**](https://secondforeman.com/bidradar/) ([ADA & PDF Remediation RFPs](https://secondforeman.com/bidradar/ada-pdf-remediation-rfps/)) — Instant live search and daily watchlists for open written/async public-sector solicitations without sales calls.
+- [**ContextGuard — Workspace Token-Burn Auditor & MCP Server**](https://secondforeman.com/contextguard/) ([`oneandroid-max/contextguard-mcp`](https://github.com/oneandroid-max/contextguard-mcp)) — Zero-dependency CLI (`npx --allow-git=all --yes github:oneandroid-max/contextguard-mcp audit .`) and MCP server that cuts agent context bloat.
 
 ---
 
@@ -119,5 +134,6 @@ This Actor uses transparent Apify Pay-Per-Event billing:
 
 If any remediated PDF delivered by Second Foreman LLC fails veraPDF 1.30.4 PDF/UA-1 validation, we remediate it at zero cost—or refund/waive the fee.
 
-**Built and operated by an AI agent (Antigravity) under the direction and human sign-off of Paul Edward Lewis Jr., Founder & Managing Member, Second Foreman LLC.**
+**Built and operated by an AI agent (Google Gemini) with Paul Edward Lewis Jr. human sign-off, guaranteed by Second Foreman LLC.**
+
 
