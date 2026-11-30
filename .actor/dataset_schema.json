@@ -22,6 +22,8 @@
           "formFieldCount",
           "missingTooltips",
           "remediationEstimateUsd",
+          "pdfInspectorUrl",
+          "vpatAuditorUrl",
           "url"
         ]
       },
@@ -44,6 +46,8 @@
           "formFieldCount": { "label": "Form Fields", "format": "number" },
           "missingTooltips": { "label": "Missing /TU", "format": "number" },
           "remediationEstimateUsd": { "label": "Est. Fix ($)", "format": "number" },
+          "pdfInspectorUrl": { "label": "PDF/UA Inspector", "format": "link" },
+          "vpatAuditorUrl": { "label": "VPAT 2.5 Auditor", "format": "link" },
           "url": { "label": "PDF URL", "format": "link" }
         }
       }

@@ -1,6 +1,6 @@
 """ISO 14289-1 (PDF/UA-1) & WCAG 2.1 AA PDF accessibility auditor powered by pypdf.
 
-Built and operated by an AI agent (Google Gemini) with Paul Lewis human sign-off,
+Built and operated by an AI agent (Google Gemini) with Paul Edward Lewis Jr. human sign-off,
 guaranteed by Second Foreman LLC (https://secondforeman.com/pdf-remediation/).
 """
 
@@ -17,6 +17,8 @@ from pypdf import PdfReader
 from pypdf.generic import ArrayObject, DictionaryObject, IndirectObject
 
 REMEDIATION_URL = "https://secondforeman.com/pdf-remediation/"
+PDF_INSPECTOR_URL = "https://secondforeman.com/bidradar/pdf-ua-file-inspector/"
+VPAT_AUDITOR_URL = "https://secondforeman.com/bidradar/vpat-acroform-auditor/"
 
 # Published Second Foreman LLC unit rates (Fixed-Fee Remediation Order Schedule)
 RATE_STANDARD_TEXT_PAGE = 1.50
@@ -498,6 +500,8 @@ def audit_pdf_bytes(
         "remediationEstimateUsd": 0.0,
         "issues": [],
         "remediationUrl": REMEDIATION_URL,
+        "pdfInspectorUrl": PDF_INSPECTOR_URL,
+        "vpatAuditorUrl": VPAT_AUDITOR_URL,
         "auditedAt": audited_at,
     }
 
