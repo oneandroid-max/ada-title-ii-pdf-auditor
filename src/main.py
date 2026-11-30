@@ -18,6 +18,7 @@ from .auditor import (
     EAA_AUDITOR_URL,
     PDF_INSPECTOR_URL,
     REMEDIATION_URL,
+    STATE_PROCUREMENT_SCORER_URL,
     VPAT_AUDITOR_URL,
     audit_pdf_bytes,
 )
@@ -76,6 +77,7 @@ def _build_run_summary(
         "vpatAuditorUrl": VPAT_AUDITOR_URL,
         "eaaAuditorUrl": EAA_AUDITOR_URL,
         "adaExceptionsWorksheetUrl": ADA_EXCEPTIONS_WORKSHEET_URL,
+        "stateProcurementScorerUrl": STATE_PROCUREMENT_SCORER_URL,
         "provider": "Second Foreman LLC",
         "disclosure": (
             "Built and operated by an AI agent (Google Gemini) with Paul Edward Lewis Jr. human sign-off, "

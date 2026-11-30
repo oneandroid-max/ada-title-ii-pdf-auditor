@@ -56,6 +56,10 @@ class AuditorTests(unittest.TestCase):
             res["adaExceptionsWorksheetUrl"],
             "https://secondforeman.com/bidradar/ada-title-ii-exceptions-undue-burden-worksheet/",
         )
+        self.assertEqual(
+            res["stateProcurementScorerUrl"],
+            "https://secondforeman.com/bidradar/state-procurement-pdaa-vadsir-scorer/",
+        )
         self.assertEqual(res["formFieldCount"], 1)
         self.assertEqual(res["missingTooltips"], 1)
         self.assertEqual(res["status"], "FAIL")
@@ -75,6 +79,10 @@ class AuditorTests(unittest.TestCase):
             summary["adaExceptionsWorksheetUrl"],
             "https://secondforeman.com/bidradar/ada-title-ii-exceptions-undue-burden-worksheet/",
         )
+        self.assertEqual(
+            summary["stateProcurementScorerUrl"],
+            "https://secondforeman.com/bidradar/state-procurement-pdaa-vadsir-scorer/",
+        )
         self.assertIn("Paul Edward Lewis Jr.", summary["disclosure"])
 
     def test_normalize_start_urls_handles_strings_and_dicts(self) -> None:
@@ -87,12 +95,14 @@ class AuditorTests(unittest.TestCase):
         parts = actor_cfg["version"].split(".")
         self.assertEqual(len(parts), 2)
         self.assertTrue(all(p.isdigit() for p in parts))
-        self.assertEqual(actor_cfg["version"], "1.4")
+        self.assertEqual(actor_cfg["version"], "1.5")
         ds_cfg = json.loads((repo_root / ".actor" / "dataset_schema.json").read_text(encoding="utf-8"))
         self.assertIn("eaaAuditorUrl", ds_cfg["views"]["overview"]["transformation"]["fields"])
         self.assertIn("eaaAuditorUrl", ds_cfg["views"]["overview"]["display"]["properties"])
         self.assertIn("adaExceptionsWorksheetUrl", ds_cfg["views"]["overview"]["transformation"]["fields"])
         self.assertIn("adaExceptionsWorksheetUrl", ds_cfg["views"]["overview"]["display"]["properties"])
+        self.assertIn("stateProcurementScorerUrl", ds_cfg["views"]["overview"]["transformation"]["fields"])
+        self.assertIn("stateProcurementScorerUrl", ds_cfg["views"]["overview"]["display"]["properties"])
 
 
 if __name__ == "__main__":
