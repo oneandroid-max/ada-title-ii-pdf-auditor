@@ -26,6 +26,7 @@
           "vpatAuditorUrl",
           "eaaAuditorUrl",
           "adaExceptionsWorksheetUrl",
+          "stateProcurementScorerUrl",
           "url"
         ]
       },
@@ -52,6 +53,7 @@
           "vpatAuditorUrl": { "label": "VPAT 2.5 Auditor", "format": "link" },
           "eaaAuditorUrl": { "label": "EU EAA Auditor", "format": "link" },
           "adaExceptionsWorksheetUrl": { "label": "28 CFR 35 Worksheet", "format": "link" },
+          "stateProcurementScorerUrl": { "label": "State PDAA Scorer", "format": "link" },
           "url": { "label": "PDF URL", "format": "link" }
         }
       }
