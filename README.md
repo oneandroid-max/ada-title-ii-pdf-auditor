@@ -1,6 +1,7 @@
 # ADA Title II & PDF/UA-1 Public Document Auditor
 
 [![Official MCP Registry — PDF/UA](https://img.shields.io/badge/MCP_Registry-wcag--pdf--ua--section--508-1d4ed8)](https://registry.modelcontextprotocol.io/v0.1/servers?search=pdf-ua)
+[![Official MCP Registry — 28 CFR 35 Exceptions](https://img.shields.io/badge/MCP_Registry-28--cfr--35--undue--burden-1e3a8a)](https://registry.modelcontextprotocol.io/v0.1/servers?search=28-cfr-35-undue-burden-archived-pdf)
 [![Official MCP Registry — EU EAA / EN 301 549](https://img.shields.io/badge/MCP_Registry-eaa--en--301--549-1e40af)](https://registry.modelcontextprotocol.io/v0.1/servers?search=en-301-549)
 [![Chrome Web Store — SignalClip](https://img.shields.io/badge/Chrome_Web_Store-SignalClip_v1.0.1-d97706)](https://chromewebstore.google.com/detail/gmoeoooobgmecpnikopanmilbebjdphf)
 [![Chrome Web Store — ContextGuard](https://img.shields.io/badge/Chrome_Web_Store-ContextGuard_v1.0.0-0f172a)](https://chromewebstore.google.com/detail/chdlakehgngdamohjclpefafedagegom)
@@ -83,7 +84,8 @@ Each audited PDF is pushed as an item to the default Dataset, and an aggregate `
   "remediationUrl": "https://secondforeman.com/pdf-remediation/",
   "pdfInspectorUrl": "https://secondforeman.com/bidradar/pdf-ua-file-inspector/",
   "vpatAuditorUrl": "https://secondforeman.com/bidradar/vpat-acroform-auditor/",
-  "eaaAuditorUrl": "https://secondforeman.com/bidradar/eaa-en-301-549-auditor/"
+  "eaaAuditorUrl": "https://secondforeman.com/bidradar/eaa-en-301-549-auditor/",
+  "adaExceptionsWorksheetUrl": "https://secondforeman.com/bidradar/ada-title-ii-exceptions-undue-burden-worksheet/"
 }
 ```
 
@@ -91,7 +93,7 @@ Each audited PDF is pushed as an item to the default Dataset, and an aggregate `
 
 ## Zero-Install Model Context Protocol (`MCP`) Server & Interactive Budget Estimator
 
-Connect any MCP client directly to Second Foreman LLC's hosted Streamable HTTP server (`v1.5.0` — **[`io.github.oneandroid-max/eaa-en-301-549-accessibility`](https://registry.modelcontextprotocol.io/v0.1/servers?search=en-301-549)**, **[`io.github.oneandroid-max/wcag-pdf-ua-section-508`](https://registry.modelcontextprotocol.io/v0.1/servers?search=pdf-ua)**, **[`io.github.oneandroid-max/ada-title-ii-pdf-inspector`](https://registry.modelcontextprotocol.io/v0.1/servers?search=ada-title-ii)**, & **[`io.github.oneandroid-max/acroform-pdf-form-accessibility`](https://registry.modelcontextprotocol.io/v0.1/servers?search=acroform)** on the Official MCP Registry) to run read-only EU EAA & `EN 301 549` (`v3.2.1` & `v4.1.1`) Clause 9/10 + Annex V audits (`ada_audit_eaa_en301549`), fillable PDF `/AcroForm` + `14`-criterion VPAT 2.5 technical drafts (`ada_inspect_acroform_and_vpat`), binary PDF conformance checks (`ada_inspect_public_pdf_ua`), `WCAG 2.2 AA` + linked-PDF webpage audits (`ada_audit_public_webpage`), and `28 CFR Part 35` remediation budget estimates (`ada_estimate_pdf_ua_remediation`) with zero setup:
+Connect any MCP client directly to Second Foreman LLC's hosted Streamable HTTP server (`v1.6.1` — `29` active servers incl. **[`io.github.oneandroid-max/28-cfr-35-undue-burden-archived-pdf`](https://registry.modelcontextprotocol.io/v0.1/servers?search=28-cfr-35-undue-burden-archived-pdf)**, **[`io.github.oneandroid-max/eaa-en-301-549-accessibility`](https://registry.modelcontextprotocol.io/v0.1/servers?search=en-301-549)**, **[`io.github.oneandroid-max/wcag-pdf-ua-section-508`](https://registry.modelcontextprotocol.io/v0.1/servers?search=pdf-ua)**, **[`io.github.oneandroid-max/ada-title-ii-pdf-inspector`](https://registry.modelcontextprotocol.io/v0.1/servers?search=ada-title-ii)**, & **[`io.github.oneandroid-max/acroform-pdf-form-accessibility`](https://registry.modelcontextprotocol.io/v0.1/servers?search=acroform)** on the Official MCP Registry) to run read-only DOJ `28 CFR §§ 35.104, 35.201(a)–(e), 35.204 & 35.205` archived-PDF exception & undue-burden triage (`ada_triage_28cfr35_exceptions`), EU EAA & `EN 301 549` (`v3.2.1` & `v4.1.1`) Clause 9/10 + Annex V audits (`ada_audit_eaa_en301549`), fillable PDF `/AcroForm` + `14`-criterion VPAT 2.5 technical drafts (`ada_inspect_acroform_and_vpat`), binary PDF conformance checks (`ada_inspect_public_pdf_ua`), `WCAG 2.2 AA` + linked-PDF webpage audits (`ada_audit_public_webpage`), and `28 CFR Part 35` remediation budget estimates (`ada_estimate_pdf_ua_remediation`) with zero setup:
 
 ```json
 {
@@ -104,6 +106,7 @@ Connect any MCP client directly to Second Foreman LLC's hosted Streamable HTTP s
 }
 ```
 
+- **DOJ ADA Title II Subpart H (`28 CFR §§ 35.104, 35.201(a)–(e), 35.204 & 35.205`) Archived PDF Exceptions & Undue-Burden Operational Triage Worksheet (`.md`/`.csv` Pro Export · [28 CFR 35.201/35.204 Technical Guide](https://secondforeman.com/bidradar/guides/28-cfr-35-201-exceptions-35-204-undue-burden-guide/)):** [https://secondforeman.com/bidradar/ada-title-ii-exceptions-undue-burden-worksheet/](https://secondforeman.com/bidradar/ada-title-ii-exceptions-undue-burden-worksheet/)
 - **Zero-Upload European Accessibility Act (EAA) & `EN 301 549` (`v3.2.1` & `v4.1.1`) Web + PDF Readiness Auditor (`16`-Clause Annex V `.md`/`.csv` Pro Export · [Clause 10 Guide](https://secondforeman.com/bidradar/guides/en-301-549-v4-1-1-pdf-clause-10-audit/)):** [https://secondforeman.com/bidradar/eaa-en-301-549-auditor/](https://secondforeman.com/bidradar/eaa-en-301-549-auditor/)
 - **Zero-Upload Fillable PDF AcroForm, XFA Lockout & VPAT 2.5 Readiness Auditor (`14`-Criterion `.md`/`.csv` Pro Export):** [https://secondforeman.com/bidradar/vpat-acroform-auditor/](https://secondforeman.com/bidradar/vpat-acroform-auditor/)
 - **Zero-Upload Browser & Remote ISO 14289-1 (`PDF/UA-1`) File Inspector (`500`-PDF Pro Batch CSV):** [https://secondforeman.com/bidradar/pdf-ua-file-inspector/](https://secondforeman.com/bidradar/pdf-ua-file-inspector/)

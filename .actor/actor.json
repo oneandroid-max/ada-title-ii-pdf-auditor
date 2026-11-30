@@ -3,7 +3,7 @@
   "name": "ada-title-ii-pdf-auditor",
   "title": "ADA Title II & PDF/UA-1 Public Document Auditor",
   "description": "Crawls municipal, university, transit, EU/UK, and public websites (including /DocumentCenter & .pdf endpoints) and audits every discovered PDF against ISO 14289-1 (PDF/UA-1), EN 301 549 Clause 10, and WCAG 2.1 / 2.2 AA with pass scores, severity ratings, and fixed-fee remediation estimates.",
-  "version": "1.3",
+  "version": "1.4",
   "buildTag": "latest",
   "defaultMemoryMbytes": 512,
   "minMemoryMbytes": 256,
