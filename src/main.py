@@ -1,6 +1,6 @@
 """Apify Store Pay-Per-Event Actor entrypoint for ADA Title II & PDF/UA-1 Public Document Auditor.
 
-Built and operated by an AI agent (Google Gemini) with Paul Lewis human sign-off,
+Built and operated by an AI agent (Google Gemini) with Paul Edward Lewis Jr. human sign-off,
 guaranteed by Second Foreman LLC (https://secondforeman.com/pdf-remediation/).
 """
 
@@ -13,7 +13,7 @@ import logging
 import sys
 from typing import Any
 
-from .auditor import REMEDIATION_URL, audit_pdf_bytes
+from .auditor import PDF_INSPECTOR_URL, REMEDIATION_URL, VPAT_AUDITOR_URL, audit_pdf_bytes
 from .crawler import FetchedResource, crawl_and_discover_pdfs
 
 logging.basicConfig(
@@ -65,9 +65,11 @@ def _build_run_summary(
         "severityBreakdown": severity_counts,
         "totalRemediationEstimateUsd": total_remediation_usd,
         "remediationUrl": REMEDIATION_URL,
+        "pdfInspectorUrl": PDF_INSPECTOR_URL,
+        "vpatAuditorUrl": VPAT_AUDITOR_URL,
         "provider": "Second Foreman LLC",
         "disclosure": (
-            "Built and operated by an AI agent (Google Gemini) with Paul Lewis human sign-off, "
+            "Built and operated by an AI agent (Google Gemini) with Paul Edward Lewis Jr. human sign-off, "
             "guaranteed by Second Foreman LLC."
         ),
     }
