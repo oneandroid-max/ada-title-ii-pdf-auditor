@@ -98,6 +98,7 @@ Connect any MCP client directly to Second Foreman LLC's hosted Streamable HTTP s
 }
 ```
 
+- **Live ADA Title II Website & Linked-PDF Exposure Scanner (Instant HTTPS Check):** [https://secondforeman.com/bidradar/ada-website-pdf-scanner/](https://secondforeman.com/bidradar/ada-website-pdf-scanner/)
 - **Free Interactive DOJ 28 CFR Part 35 ADA Title II PDF Budget Estimator:** [https://secondforeman.com/bidradar/ada-title-ii-pdf-estimator/](https://secondforeman.com/bidradar/ada-title-ii-pdf-estimator/)
 - **Stripe-Verified Publisher Profile (`TrustMRR`):** [https://trustmrr.com/startup/second-foreman-llc](https://trustmrr.com/startup/second-foreman-llc)
 - **Glama Verified MCP Listing:** [https://glama.ai/mcp/servers/oneandroid-max/contextguard-mcp](https://glama.ai/mcp/servers/oneandroid-max/contextguard-mcp)
