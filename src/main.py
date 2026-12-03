@@ -13,11 +13,14 @@ import logging
 import sys
 from typing import Any
 
+from . import __version__
 from .auditor import (
     ADA_EXCEPTIONS_WORKSHEET_URL,
     EAA_AUDITOR_URL,
     PDF_INSPECTOR_URL,
+    PRO_PASS_30D_URL,
     REMEDIATION_URL,
+    SINGLE_PDF_CHECKOUT_URL,
     STATE_PROCUREMENT_SCORER_URL,
     VPAT_AUDITOR_URL,
     audit_pdf_bytes,
@@ -65,6 +68,7 @@ def _build_run_summary(
         for level in ("PASS", "LOW", "MEDIUM", "HIGH", "CRITICAL")
     }
     return {
+        "version": __version__,
         "pagesCrawled": crawl_stats["pagesCrawled"],
         "pdfsAudited": total,
         "passedPdfs": passed,
@@ -73,12 +77,16 @@ def _build_run_summary(
         "severityBreakdown": severity_counts,
         "totalRemediationEstimateUsd": total_remediation_usd,
         "remediationUrl": REMEDIATION_URL,
+        "singlePdfCheckoutUrl": SINGLE_PDF_CHECKOUT_URL,
+        "proPass30dCheckoutUrl": PRO_PASS_30D_URL,
         "pdfInspectorUrl": PDF_INSPECTOR_URL,
         "vpatAuditorUrl": VPAT_AUDITOR_URL,
         "eaaAuditorUrl": EAA_AUDITOR_URL,
         "adaExceptionsWorksheetUrl": ADA_EXCEPTIONS_WORKSHEET_URL,
         "stateProcurementScorerUrl": STATE_PROCUREMENT_SCORER_URL,
         "provider": "Second Foreman LLC",
+        "samUei": "U4BYU2ELNVW1",
+        "cageCode": "280W0",
         "disclosure": (
             "Built and operated by an AI agent (Google Gemini) with Paul Edward Lewis Jr. human sign-off, "
             "guaranteed by Second Foreman LLC."

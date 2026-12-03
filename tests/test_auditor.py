@@ -10,7 +10,15 @@ import unittest
 from pypdf import PdfWriter
 from pypdf.generic import ArrayObject, BooleanObject, DictionaryObject, NameObject, TextStringObject
 
-from src.auditor import PDF_INSPECTOR_URL, REMEDIATION_URL, VPAT_AUDITOR_URL, audit_pdf_bytes
+from src import __version__
+from src.auditor import (
+    PDF_INSPECTOR_URL,
+    PRO_PASS_30D_URL,
+    REMEDIATION_URL,
+    SINGLE_PDF_CHECKOUT_URL,
+    VPAT_AUDITOR_URL,
+    audit_pdf_bytes,
+)
 from src.main import _build_run_summary, _normalize_start_urls
 
 
@@ -49,6 +57,8 @@ class AuditorTests(unittest.TestCase):
         raw = _make_pdf_bytes(tagged=False, with_form_missing_tu=True)
         res = audit_pdf_bytes(raw, url="https://example.gov/form.pdf", filename="form.pdf", http_status=200)
         self.assertEqual(res["remediationUrl"], REMEDIATION_URL)
+        self.assertEqual(res["singlePdfCheckoutUrl"], SINGLE_PDF_CHECKOUT_URL)
+        self.assertEqual(res["proPass30dCheckoutUrl"], PRO_PASS_30D_URL)
         self.assertEqual(res["pdfInspectorUrl"], PDF_INSPECTOR_URL)
         self.assertEqual(res["vpatAuditorUrl"], VPAT_AUDITOR_URL)
         self.assertEqual(res["eaaAuditorUrl"], "https://secondforeman.com/bidradar/eaa-en-301-549-auditor/")
@@ -69,9 +79,15 @@ class AuditorTests(unittest.TestCase):
         raw = _make_pdf_bytes(tagged=True, with_form_missing_tu=False)
         res = audit_pdf_bytes(raw, url="https://example.gov/packet.pdf", filename="packet.pdf", http_status=200)
         summary = _build_run_summary([res], {"pagesCrawled": 2})
+        self.assertEqual(__version__, "1.2.6")
+        self.assertEqual(summary["version"], "1.2.6")
         self.assertEqual(summary["pagesCrawled"], 2)
         self.assertEqual(summary["pdfsAudited"], 1)
         self.assertEqual(summary["remediationUrl"], REMEDIATION_URL)
+        self.assertEqual(summary["singlePdfCheckoutUrl"], "https://secondforeman.com/api/checkout?plan=pdf99&from=cli")
+        self.assertEqual(summary["proPass30dCheckoutUrl"], "https://secondforeman.com/api/checkout?plan=pass30&from=cli")
+        self.assertEqual(summary["samUei"], "U4BYU2ELNVW1")
+        self.assertEqual(summary["cageCode"], "280W0")
         self.assertEqual(summary["pdfInspectorUrl"], PDF_INSPECTOR_URL)
         self.assertEqual(summary["vpatAuditorUrl"], VPAT_AUDITOR_URL)
         self.assertEqual(summary["eaaAuditorUrl"], "https://secondforeman.com/bidradar/eaa-en-301-549-auditor/")
@@ -89,7 +105,7 @@ class AuditorTests(unittest.TestCase):
         urls = _normalize_start_urls([" https://a.gov ", {"url": "https://b.gov/doc.pdf"}, {}])
         self.assertEqual(urls, ["https://a.gov", "https://b.gov/doc.pdf"])
 
-    def test_actor_json_version_is_two_part_major_minor(self) -> None:
+    def test_actor_json_version_is_two_part_major_minor_and_readme_leads_with_pdf99_pass30(self) -> None:
         repo_root = pathlib.Path(__file__).resolve().parents[1]
         actor_cfg = json.loads((repo_root / ".actor" / "actor.json").read_text(encoding="utf-8"))
         parts = actor_cfg["version"].split(".")
@@ -103,6 +119,12 @@ class AuditorTests(unittest.TestCase):
         self.assertIn("adaExceptionsWorksheetUrl", ds_cfg["views"]["overview"]["display"]["properties"])
         self.assertIn("stateProcurementScorerUrl", ds_cfg["views"]["overview"]["transformation"]["fields"])
         self.assertIn("stateProcurementScorerUrl", ds_cfg["views"]["overview"]["display"]["properties"])
+        readme_text = (repo_root / "README.md").read_text(encoding="utf-8")
+        self.assertIn("https://secondforeman.com/api/checkout?plan=pdf99&from=cli", readme_text)
+        self.assertIn("https://secondforeman.com/api/checkout?plan=pass30&from=cli", readme_text)
+        self.assertIn("UEI: U4BYU2ELNVW1", readme_text)
+        self.assertIn("CAGE: 280W0", readme_text)
+        self.assertNotIn("buy.stripe.com", readme_text)
 
 
 if __name__ == "__main__":

@@ -17,6 +17,8 @@ from pypdf import PdfReader
 from pypdf.generic import ArrayObject, DictionaryObject, IndirectObject
 
 REMEDIATION_URL = "https://secondforeman.com/pdf-remediation/"
+SINGLE_PDF_CHECKOUT_URL = "https://secondforeman.com/api/checkout?plan=pdf99&from=cli"
+PRO_PASS_30D_URL = "https://secondforeman.com/api/checkout?plan=pass30&from=cli"
 PDF_INSPECTOR_URL = "https://secondforeman.com/bidradar/pdf-ua-file-inspector/"
 VPAT_AUDITOR_URL = "https://secondforeman.com/bidradar/vpat-acroform-auditor/"
 EAA_AUDITOR_URL = "https://secondforeman.com/bidradar/eaa-en-301-549-auditor/"
@@ -503,6 +505,8 @@ def audit_pdf_bytes(
         "remediationEstimateUsd": 0.0,
         "issues": [],
         "remediationUrl": REMEDIATION_URL,
+        "singlePdfCheckoutUrl": SINGLE_PDF_CHECKOUT_URL,
+        "proPass30dCheckoutUrl": PRO_PASS_30D_URL,
         "pdfInspectorUrl": PDF_INSPECTOR_URL,
         "vpatAuditorUrl": VPAT_AUDITOR_URL,
         "eaaAuditorUrl": EAA_AUDITOR_URL,
