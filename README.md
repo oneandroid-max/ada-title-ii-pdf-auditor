@@ -14,7 +14,8 @@ Designed for state and local governments, transit authorities, housing authoriti
 
 > **Run Instantly in Your Browser (Zero File Upload) or Unlock Pro Exports:**
 > - **[Zero-Upload PDF/UA-1 File Inspector](https://secondforeman.com/bidradar/pdf-ua-file-inspector/)** · **[Fillable AcroForm & VPAT 2.5 Auditor](https://secondforeman.com/bidradar/vpat-acroform-auditor/)** · **[Texas DIR PDAA, VADSIR & State Scorer](https://secondforeman.com/bidradar/state-procurement-pdaa-vadsir-scorer/)** · **[DOJ 28 CFR § 35.201 & § 35.204 Worksheet](https://secondforeman.com/bidradar/ada-title-ii-exceptions-undue-burden-worksheet/)**
-> - **Instant Self-Serve Pro Pass (Stripe):** [**Unlock Monthly Pro ($29/mo, cancel anytime)**](https://secondforeman.com/api/checkout?plan=monthly&from=bidradar) · [**Founding Annual Suite ($149/yr)**](https://secondforeman.com/api/checkout?plan=annual&from=bidradar) — *billed via Second Foreman's unified **SignalClip Pro** pass; one instant `SC1.` key unlocks 500-PDF batch CSVs, automated VPAT 2.5 / PDAA / Annex V `.md`+`.csv` exports, BidRadar, ContextGuard & SignalClip.*
+> - **Instant Self-Serve Pro Pass (Stripe):** [**Unlock Monthly Pro ($29/mo, cancel anytime)**](https://secondforeman.com/api/checkout?plan=monthly&from=bidradar) · [**Founding Annual Suite ($149/yr)**](https://secondforeman.com/api/checkout?plan=annual&from=bidradar) — *billed via **Second Foreman Pro**; one instant `SC1.` key unlocks 500-PDF batch CSVs, automated VPAT 2.5 / PDAA / Annex V `.md`+`.csv` exports, `608Pass`, `BidRadar`, `ContextGuard` & `SignalClip`.*
+> - **Done-For-You 0-Failure `veraPDF 1.30.4` Remediation (Gov P-Card / Net-30 PO Ready):** [**$2,500 Prepaid 1,650-Page Title II Block & Free Page-1 Proof (`SAM.gov` Active UEI `U4BYU2ELNVW1` · CAGE `280W0`)**](https://secondforeman.com/ada-remediation/#pricing)
 
 ---
 
@@ -98,7 +99,7 @@ Each audited PDF is pushed as an item to the default Dataset, and an aggregate `
 
 ## Zero-Install Model Context Protocol (`MCP`) Server & Interactive Budget Estimator
 
-Connect any MCP client directly to Second Foreman LLC's hosted Streamable HTTP server (`v1.7.0` — `30` active servers incl. **[`io.github.oneandroid-max/texas-dir-pdaa-state-vpat`](https://registry.modelcontextprotocol.io/v0.1/servers?search=texas-dir-pdaa-state-vpat)**, **[`io.github.oneandroid-max/28-cfr-35-undue-burden-archived-pdf`](https://registry.modelcontextprotocol.io/v0.1/servers?search=28-cfr-35-undue-burden-archived-pdf)**, **[`io.github.oneandroid-max/eaa-en-301-549-accessibility`](https://registry.modelcontextprotocol.io/v0.1/servers?search=en-301-549)**, **[`io.github.oneandroid-max/wcag-pdf-ua-section-508`](https://registry.modelcontextprotocol.io/v0.1/servers?search=pdf-ua)**, **[`io.github.oneandroid-max/ada-title-ii-pdf-inspector`](https://registry.modelcontextprotocol.io/v0.1/servers?search=ada-title-ii)**, & **[`io.github.oneandroid-max/acroform-pdf-form-accessibility`](https://registry.modelcontextprotocol.io/v0.1/servers?search=acroform)** on the Official MCP Registry) to run read-only Texas DIR `1 TAC Ch. 206 & 213` PDAA/VADSIR, WaTech `USER-01` (`WCAG 2.2 AA`), & Virginia `HB2541` state procurement scoring (`ada_score_state_procurement_pdaa`), DOJ `28 CFR §§ 35.104, 35.201(a)–(e), 35.204 & 35.205` archived-PDF exception & undue-burden triage (`ada_triage_28cfr35_exceptions`), EU EAA & `EN 301 549` (`v3.2.1` & `v4.1.1`) Clause 9/10 + Annex V audits (`ada_audit_eaa_en301549`), fillable PDF `/AcroForm` + `14`-criterion VPAT 2.5 technical drafts (`ada_inspect_acroform_and_vpat`), binary PDF conformance checks (`ada_inspect_public_pdf_ua`), `WCAG 2.2 AA` + linked-PDF webpage audits (`ada_audit_public_webpage`), and `28 CFR Part 35` remediation budget estimates (`ada_estimate_pdf_ua_remediation`) with zero setup:
+Connect any MCP client directly to Second Foreman LLC's hosted Streamable HTTP server (`v1.8.0` — `30` active servers incl. **[`io.github.oneandroid-max/texas-dir-pdaa-state-vpat`](https://registry.modelcontextprotocol.io/v0.1/servers?search=texas-dir-pdaa-state-vpat)**, **[`io.github.oneandroid-max/28-cfr-35-undue-burden-archived-pdf`](https://registry.modelcontextprotocol.io/v0.1/servers?search=28-cfr-35-undue-burden-archived-pdf)**, **[`io.github.oneandroid-max/eaa-en-301-549-accessibility`](https://registry.modelcontextprotocol.io/v0.1/servers?search=en-301-549)**, **[`io.github.oneandroid-max/wcag-pdf-ua-section-508`](https://registry.modelcontextprotocol.io/v0.1/servers?search=pdf-ua)**, **[`io.github.oneandroid-max/ada-title-ii-pdf-inspector`](https://registry.modelcontextprotocol.io/v0.1/servers?search=ada-title-ii)**, & **[`io.github.oneandroid-max/acroform-pdf-form-accessibility`](https://registry.modelcontextprotocol.io/v0.1/servers?search=acroform)** on the Official MCP Registry) to run read-only Texas DIR `1 TAC Ch. 206 & 213` PDAA/VADSIR, WaTech `USER-01` (`WCAG 2.2 AA`), & Virginia `HB2541` state procurement scoring (`ada_score_state_procurement_pdaa`), DOJ `28 CFR §§ 35.104, 35.201(a)–(e), 35.204 & 35.205` archived-PDF exception & undue-burden triage (`ada_triage_28cfr35_exceptions`), EU EAA & `EN 301 549` (`v3.2.1` & `v4.1.1`) Clause 9/10 + Annex V audits (`ada_audit_eaa_en301549`), fillable PDF `/AcroForm` + `14`-criterion VPAT 2.5 technical drafts (`ada_inspect_acroform_and_vpat`), binary PDF conformance checks (`ada_inspect_public_pdf_ua`), `WCAG 2.2 AA` + linked-PDF webpage audits (`ada_audit_public_webpage`), and `28 CFR Part 35` remediation budget estimates (`ada_estimate_pdf_ua_remediation`) with zero setup:
 
 ```json
 {
@@ -125,7 +126,7 @@ Connect any MCP client directly to Second Foreman LLC's hosted Streamable HTTP s
 
 ## Need Failing PDFs Remediated to 0-Failure veraPDF PDF/UA-1?
 
-`remediationEstimateUsd` reflects **Second Foreman LLC's** published fixed-fee unit rates (standalone minimum $25; multi-document agency blocks draw down at unit rates or via our **$2,500 / 1,650-page prepaid Government P-Card / PO block**):
+`remediationEstimateUsd` reflects **Second Foreman LLC's** published fixed-fee unit rates (standalone minimum $25; multi-document agency blocks draw down at unit rates or via our [**$2,500 / 1,650-page prepaid Government P-Card / PO block**](https://secondforeman.com/ada-remediation/#pricing)):
 
 - **Standard Text PDF/Word**: `$1.50 / page`
 - **Scanned OCR Rebuild**: `$3.00 / page`
@@ -134,7 +135,7 @@ Connect any MCP client directly to Second Foreman LLC's hosted Streamable HTTP s
 
 **Free Page-1 Proof Before You Spend a Dollar:** Send any failing public PDF or URL to [https://secondforeman.com/pdf-remediation/](https://secondforeman.com/pdf-remediation/) and receive Page 1 fully tagged to ISO 14289-1 (PDF/UA-1) with a 0-failed-rules **veraPDF 1.30.4** report in 24 hours at zero cost.
 
-- **SAM.gov UEI**: `U4BYU2ELNVW1` (Veteran-Owned Small Business, 801 NW 10th Street #470, Oklahoma City, OK 73106-6931)
+- **SAM.gov All-Awards Active**: UEI `U4BYU2ELNVW1` · DLA CAGE `280W0` (Veteran-Owned Small Business, 801 NW 10th Street #470, Oklahoma City, OK 73106-6931)
 - **Contact**: `hello@secondforeman.com`
 
 ---
